@@ -1,0 +1,4 @@
+github.com/bigwhite/issue2md v1.3.1 h1:qkQrDZiyVk7BCed8acNEqf3UyDtRy+cP2iGaZP2Lf4A=
+github.com/bigwhite/issue2md v1.3.1/go.mod h1:QItOoDODQ1WaGz1Yp0XTzdhnn643+/XFkB/rHrXGJJ8=
+github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+github.com/google/uuid v1.6.0/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
